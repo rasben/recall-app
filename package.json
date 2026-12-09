@@ -30,7 +30,7 @@
     "bits-ui": "^2.20.2"
   },
   "devDependencies": {
-    "@lucide/svelte": "^1.84.0",
+    "@lucide/svelte": "^1.88.0",
     "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/kit": "^3.4.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.2",
