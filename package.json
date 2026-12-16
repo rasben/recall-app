@@ -41,7 +41,7 @@
     "mode-watcher": "^1.1.0",
     "prettier": "^3.10.1",
     "prettier-plugin-svelte": "^4.2.0",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "svelte": "^5.59.2",
     "svelte-check": "^4.7.9",
     "svelte-sonner": "^1.2.3",
